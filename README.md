@@ -83,12 +83,5 @@ Future enhancements to the project may include:
 
 ---
 
-## Contributing
 
-Contributions are welcome! Please check the [contributing guidelines](CONTRIBUTING.md).
 
----
-
-## License
-
-This project is licensed under the [MIT License](LICENSE).
